@@ -14,7 +14,7 @@ test_path = os.path.join(BASE_DIR, "Datasets", "Test.csv")
 test_data = pd.read_csv(test_path)
 
 # Select one normal traffic record
-normal_record = test_data[test_data["label"] == 1].iloc[0]
+normal_record = test_data[test_data["label"] == 0].iloc[0]
 
 # Extract the 41 input features
 traffic_features = normal_record.drop(
