@@ -41,7 +41,6 @@ try:
             actual_category = "Normal Traffic"
         else:
             actual_category = "Attack"
-
         # Extract 41 input features
         traffic_features = selected_record.drop(
             labels=["label", "attack_type"]
